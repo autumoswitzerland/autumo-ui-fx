@@ -129,28 +129,19 @@ jobs:
 
       - name: Create GitHub Release
         if: inputs.create_release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ inputs.tag }}
-          target_commitish: ${{ github.sha }}
-          name: autumo UI FX ${{ env.VERSION }}
-          files: product/*.zip
-          draft: false
-          prerelease: false
-          body_path: /tmp/notes.md
-            - Developer documentation
-            - License information
-            - Third-party licenses
-
-            **Highlights:**
-
-            - Application-shell lifecycle for Java FX desktop apps
-            - Simplified JavaFX application development
-            - Installer, i18n (PO gettext), user settings and recent files 
-            - MVC-based application architecture
-            - Reusable UI components and utilities
-            - HTML-based views
-
-            See the [demo project](https://github.com/autumoswitzerland/autumo-ui-fx-demo).
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          if gh release view "${{ inputs.tag }}" >/dev/null 2>&1; then
+            gh release edit "${{ inputs.tag }}" \
+              --title "autumo UI FX ${{ env.VERSION }}" \
+              --notes-file /tmp/notes.md
+            gh release upload "${{ inputs.tag }}" product/*.zip --clobber
+          else
+            gh release create "${{ inputs.tag }}" \
+              --target "${{ github.sha }}" \
+              --title "autumo UI FX ${{ env.VERSION }}" \
+              --notes-file /tmp/notes.md \
+              product/*.zip
+          fi
