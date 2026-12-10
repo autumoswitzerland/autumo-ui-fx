@@ -28,16 +28,6 @@ Version 1.3.0
 | License | Apache License, Version 2.0 |
 | License link | https://www.apache.org/licenses/LICENSE-2.0.txt |
 
-**ValidatorFX**
-
-| Field | Value |
-|-------|-------|
-| Maven | net.synedra:validatorfx |
-| Homepage | https://github.com/effad/ValidatorFX |
-| Description | A validation framework for JavaFX. |
-| License | Apache License, Version 2.0 |
-| License link | https://www.apache.org/licenses/LICENSE-2.0.txt |
-
 **Apache Commons Lang**
 
 | Field | Value |

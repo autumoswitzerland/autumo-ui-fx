@@ -38,9 +38,10 @@ window:
 
 There is also a commercial version of this package that provides additional components:
 
-- **Licensing and registration.** The framework includes a registration view integrated 
-  with a fully functional licensing implementation, an online license server platform, 
-  and license file management.
+- **Licensing and registration.** The commercial version includes a registration panel 
+  integrated with a fully functional licensing implementation, an online license server 
+  platform, and license file management. This public version contains only a non-functional 
+  registration panel as showcase.
 - **Common base libraries.** A collection of reusable libraries providing numerous 
   additional foundational components, primarily designed to support the application 
   lifecycle of desktop applications.
@@ -469,7 +470,7 @@ HTML bodies of the standard panes, loaded relative to your app class.
   ./gradlew publishToMavenLocal
   ```
 
-- **Dependencies:** The framework uses RSyntaxTextArea 3.5.0, ValidatorFX 1.0.0, Gson 2.11.0, SLF4J 2.0.17, Log4j2 2.26.1 and Apache Commons Lang 3.21.0. JavaFX 25 is configured separately by the consuming application.
+- **Dependencies:** The framework uses RSyntaxTextArea 3.5.0, Gson 2.11.0, SLF4J 2.0.17, Log4j2 2.26.1 and Apache Commons Lang 3.21.0. JavaFX 25 is configured separately by the consuming application.
 
 For normal application development, use the published artifact from Maven Central. Publishing to Maven Local is only necessary when developing or testing changes to the framework itself.
 
@@ -499,7 +500,6 @@ The following dependencies and scopes reflect the current framework build.
 | `com.fifesoft:rsyntaxtextarea:3.5.0` | `api` | Code editor component (RSyntaxTextArea + RTextScrollPane), embedded into JavaFX with a SwingNode. |
 | `com.google.code.gson:gson:2.11.0` | `implementation` | JSON pretty-printing. |
 | `org.apache.commons:commons-lang3:3.21.0` | `implementation` | Utility classes. |
-| `net.synedra:validatorfx:1.0.0` | `implementation` | JavaFX control validation. |
 
 > JavaFX 25 is provided separately by the consuming application through the OpenJFX Gradle plugin. It is not exposed transitively by this library.
 

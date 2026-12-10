@@ -20,13 +20,17 @@ import java.util.ResourceBundle;
 
 import ch.autumo.ui.data.CountryData;
 import ch.autumo.ui.fx.BaseApp;
+import ch.autumo.ui.fx.control.FlagTextField;
 import ch.autumo.ui.fx.model.DefaultPaneModel;
 import ch.autumo.ui.fx.view.DefaultInfoView;
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
 import javafx.scene.control.ComboBox;
+import javafx.scene.control.Label;
 import javafx.scene.control.TextArea;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 
 /**
@@ -49,12 +53,21 @@ public class RegistrationController extends DefaultInfoController {
 	/** Field: Country. */
 	@FXML
 	protected ComboBox<CountryData.Country> regCountry;
+	/** Field: Country (read-only, flag inside the field). */
+	@FXML
+	protected FlagTextField regCountryField;
 	/** Field: Email. */
 	@FXML
 	protected TextField regEmail;
-	/** Area: License key. */
+	/** Box: license file selection. */
 	@FXML
-	protected TextArea regLicenseKey;
+	protected HBox regLicenseFileBox;
+	/** Button: select license file. */
+	@FXML
+	protected Button regSelectLicenseFile;
+	/** Label: selected license file name. */
+	@FXML
+	protected Label regLicenseFileName;
 	/** Area: Problems. */
 	@FXML
 	protected TextArea regProblems;
@@ -120,6 +133,14 @@ public class RegistrationController extends DefaultInfoController {
 	}
 
 	/**
+	 * Get country field (read-only, flag inside the field).
+	 * @return country field
+	 */
+	public FlagTextField getRegCountryField() {
+		return regCountryField;
+	}
+
+	/**
 	 * Get first name field.
 	 * @return first name field
 	 */
@@ -128,11 +149,27 @@ public class RegistrationController extends DefaultInfoController {
 	}
 
 	/**
-	 * License key.
-	 * @return license key
+	 * Get license file selection box.
+	 * @return selection box
 	 */
-	public TextArea getRegLicenseKey() {
-		return regLicenseKey;
+	public HBox getRegLicenseFileBox() {
+		return regLicenseFileBox;
+	}
+
+	/**
+	 * Get select-license-file button.
+	 * @return select button
+	 */
+	public Button getRegSelectLicenseFile() {
+		return regSelectLicenseFile;
+	}
+
+	/**
+	 * Get selected license file name label.
+	 * @return file name label
+	 */
+	public Label getRegLicenseFileName() {
+		return regLicenseFileName;
 	}
 
 	/**
@@ -141,6 +178,14 @@ public class RegistrationController extends DefaultInfoController {
 	 */
 	public TextArea getRegProblems() {
 		return regProblems;
+	}
+
+	/**
+	 * Get license pane.
+	 * @return license pane
+	 */
+	public BorderPane getRegPaneLicense() {
+		return regPaneLicense;
 	}
 
 	/**

@@ -1,7 +1,7 @@
 /**
  *
  * JavaFX build-script for autumo UI FX.
- * Version: 1.2
+ * Version: 1.3
  *
  * 2026 autumo GmbH
  * Date: 03.11.2026
@@ -123,9 +123,6 @@ dependencies {
 
     // Apache Commons Lang: utility classes used internally by the framework.
     implementation 'org.apache.commons:commons-lang3:3.21.0'
-
-    // ValidatorFX: provides validation support for JavaFX controls.
-    implementation "net.synedra:validatorfx:1.0.0"
 
     // Maven Central publishing: includes this project in the aggregated deployment.
     nmcpAggregation project(':')

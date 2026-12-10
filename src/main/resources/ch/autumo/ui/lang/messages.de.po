@@ -221,8 +221,17 @@ msgstr "Land:"
 msgid "reg.email"
 msgstr "E-Mail:"
 
-msgid "reg.licenseKey"
-msgstr "Lizenzschlüssel:"
+msgid "reg.licenseFile"
+msgstr "Lizenzdatei:"
+
+msgid "reg.selectLicenseFile"
+msgstr "license.json auswählen..."
+
+msgid "reg.noFileSelected"
+msgstr "Keine Datei ausgewählt"
+
+msgid "reg.showcaseHint"
+msgstr "Showcase: Wählen Sie eine signierte license.json aus, um deren Inhalt anzuzeigen. Es wird keine echte Registrierung durchgeführt."
 
 msgid "Registration.title"
 msgstr "Registrierung"
@@ -262,3 +271,6 @@ msgstr "Der Registrierungsserver konnte nicht kontaktiert werden, versuchen Sie 
 
 msgid "Registration.invalid"
 msgstr "Ihre Lizenz ist ungültig. Wenn dies ein Fehler ist,\nkontaktieren Sie uns: {0}."
+
+msgid "menu.Language"
+msgstr "Sprache"

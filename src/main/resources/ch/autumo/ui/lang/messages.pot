@@ -226,7 +226,16 @@ msgstr ""
 msgid "reg.email"
 msgstr ""
 
-msgid "reg.licenseKey"
+msgid "reg.licenseFile"
+msgstr ""
+
+msgid "reg.selectLicenseFile"
+msgstr ""
+
+msgid "reg.noFileSelected"
+msgstr ""
+
+msgid "reg.showcaseHint"
 msgstr ""
 
 msgid "Registration.title"
@@ -266,4 +275,7 @@ msgid "Registration.online.fail"
 msgstr ""
 
 msgid "Registration.invalid"
+msgstr ""
+
+msgid "menu.Language"
 msgstr ""
